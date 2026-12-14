@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="180" viewBox="0 0 600 180" role="img" aria-labelledby="title">
+  <title id="title">x86 assembly in a terminal</title>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#9fe5c5" opacity=".28"/>
+    </pattern>
+    <clipPath id="card"><rect width="600" height="180" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="600" height="180" fill="#102923"/>
+    <rect width="600" height="180" fill="url(#grid)"/>
+    <path d="M367 0v24l41 41v52l40 40h152M424 0v25l41 41v38l39 39h96M475 0v21l44 44v21l38 38h43" fill="none" stroke="#7dd7b4" stroke-opacity=".36" stroke-width="2"/>
+    <rect x="48" y="25" width="315" height="130" rx="12" fill="#142e2a" stroke="#78c3a4" stroke-width="2"/>
+    <path d="M48 55h315" stroke="#4c786c"/>
+    <g fill="#a1e8c7">
+      <circle cx="65" cy="40" r="2.5"/>
+      <circle cx="76" cy="40" r="2.5"/>
+      <circle cx="87" cy="40" r="2.5"/>
+    </g>
+    <g fill="#d4ffea" font-family="DejaVu Sans Mono, monospace" font-size="20">
+      <text x="66" y="92">mov ax, 0x07c0</text>
+      <text x="66" y="125">mov ds, ax</text>
+    </g>
+    <text x="416" y="106" fill="#b5f9d6" font-family="DejaVu Sans Mono, monospace" font-weight="700" font-size="34">x86</text>
+  </g>
+</svg>

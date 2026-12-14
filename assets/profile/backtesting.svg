@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="180" viewBox="0 0 600 180" role="img" aria-labelledby="title">
+  <title id="title">Illustrative candlestick chart</title>
+  <defs>
+    <pattern id="grid" width="28" height="22" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V22" stroke="#bac3f4" stroke-opacity=".23" fill="none"/>
+    </pattern>
+    <clipPath id="card"><rect width="600" height="180" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="600" height="180" fill="#171f39"/>
+    <rect x="43" y="24" width="514" height="132" rx="8" fill="url(#grid)" stroke="#7483ad" stroke-opacity=".5"/>
+    <path d="M43 119h514m0-58H43" stroke="#a2b3f7" stroke-opacity=".55" fill="none" stroke-dasharray="5 6"/>
+    <path d="m74 132 51-22 51 9 51-31 51 9 51-35 51 5 51-25 51 11 51-22" fill="none" stroke="#849af1" stroke-opacity=".78" stroke-width="2"/>
+    <g stroke="#c2d0ff" stroke-width="2" fill="#a6bafb">
+      <path d="M74 103v47m51-66v52m102-75v56m102-78v43m102-57v40m102-43v32" fill="none"/>
+      <path d="M67 119h14v20H67zm51-22h14v22h-14zm102-22h14v23h-14zm102-25h14v18h-14zm102-17h14v18h-14zm102-3h14v13h-14z"/>
+    </g>
+    <g stroke="#9a8de1" stroke-width="2" fill="#222747">
+      <path d="M176 96v48m102-67v44m102-71v39m102-53v33" fill="none"/>
+      <path d="M169 112h14v17h-14zm102-25h14v20h-14zm102-27h14v15h-14zm102-15h14v14h-14z"/>
+    </g>
+  </g>
+</svg>
