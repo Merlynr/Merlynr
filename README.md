@@ -1,17 +1,10 @@
-- 👋 Hi, I’m @Merlynr
-- 👀 I’m interested in Linux
-- 🌱 I’m currently learning Graduate
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...lcq1013962426@gmail.com
+# Hi, I’m Merlynr 👋
 
-<!---
-Merlynr/Merlynr is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I’m interested in Linux and how operating systems work.
 
-<a href=#><img src="contribution.svg"></a>
+## Selected projects
 
-<p align="center"> 
-  Visitor count<br>
-  <img src="https://profile-counter.glitch.me/merlynr/count.svg" />
-</p>
+- [os-elephant](https://github.com/Merlynr/os-elephant) — Operating system experiments with x86 assembly and the Bochs emulator.
+- [Turtle Strategy Backtester](https://github.com/Merlynr/Turtle-Strategy-Backtester) — A single-asset backtesting workflow built around historical data and reproducible runs.
+
+[Browse my repositories](https://github.com/Merlynr?tab=repositories) · [Email me](mailto:lcq1013962426@gmail.com)
